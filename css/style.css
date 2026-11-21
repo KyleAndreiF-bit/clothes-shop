@@ -1,0 +1,325 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Calibri:wght@400;700&display=swap');
+
+:root {
+    --primary-blue: #1b4965;
+    --accent-blue: #0056b3;
+    --dark-bg: #111111;
+    --light-bg: #ffffff;
+    --card-bg: #f8f9fa;
+    --text-color: #222222;
+    --border-color: #d1d5db;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Calibri', Arial, sans-serif;
+    color: var(--text-color);
+    background-color: var(--light-bg);
+    line-height: 1.6;
+}
+
+/* Header & Pinterest-style Fancy Logo */
+header {
+    background-color: var(--dark-bg);
+    color: var(--light-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2.5rem;
+    border-bottom: 2px solid var(--primary-blue);
+}
+
+header .logo {
+    font-family: 'Courgette', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--light-bg);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: var(--light-bg);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: color 0.2s ease;
+}
+
+nav a:hover, nav a.active {
+    color: #62b6cb;
+}
+
+/* Page Container */
+.container {
+    max-width: 950px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.page-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--dark-bg);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+/* Product Cards Layout */
+.item-card {
+    display: flex;
+    gap: 1.5rem;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.item-image {
+    flex: 1;
+    max-width: 220px;
+    background-color: #e5e7eb;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    font-size: 0.9rem;
+    border-radius: 4px;
+}
+
+.item-description {
+    flex: 2;
+}
+
+.item-description h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    margin-bottom: 0.4rem;
+    color: var(--primary-blue);
+}
+
+.price {
+    font-weight: bold;
+    color: var(--dark-bg);
+    margin-bottom: 0.5rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary-blue);
+    color: white;
+    padding: 0.5rem 1.2rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 0.8rem;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--accent-blue);
+}
+
+/* About & Contact Content Styling */
+.content-box {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 1.5rem;
+}
+
+.content-box p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+/* Footer with Suggestion Box Integrated */
+footer {
+    background-color: var(--dark-bg);
+    color: var(--light-bg);
+    padding: 3rem 2rem 1.5rem 2rem;
+    margin-top: 4rem;
+}
+
+.footer-content {
+    max-width: 950px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #333;
+}
+
+.suggestion-box h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 0.5rem;
+    color: #62b6cb;
+}
+
+.suggestion-box input, .suggestion-box textarea {
+    width: 100%;
+    padding: 0.6rem;
+    margin-top: 0.4rem;
+    background: #222;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.suggestion-box textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+.footer-info h4 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 0.5rem;
+    color: #62b6cb;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* Category Sub-Navigation Bar */
+.category-nav {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.category-nav a {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.category-nav a:hover, .category-nav a.active-cat {
+    background-color: var(--primary-blue);
+    color: white;
+    border-color: var(--primary-blue);
+}
+
+/* Category Section Headings inside Browse */
+.section-header {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    margin: 2.5rem 0 1rem 0;
+    color: var(--primary-blue);
+    border-left: 4px solid var(--primary-blue);
+    padding-left: 0.8rem;
+}
+
+/* Success State for Add to Cart Button */
+.btn.added {
+    background-color: #2d6a4f !important;
+    cursor: default;
+    transform: scale(0.98);
+}
+
+/* ================= DROPDOWN NAVIGATION HOVER MENU ================= */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--dark-bg);
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.3);
+    z-index: 100;
+    list-style: none;
+    padding: 0.5rem 0;
+    border-radius: 4px;
+    border: 1px solid #333;
+}
+
+.dropdown-content li a {
+    color: var(--light-bg);
+    padding: 10px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 0.95rem;
+    white-space: nowrap;
+}
+
+.dropdown-content li a:hover {
+    background-color: var(--primary-blue);
+    color: white;
+}
+
+/* Show dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* ================= SIZE SELECTOR STYLES ================= */
+.size-selector {
+    display: flex;
+    gap: 0.8rem;
+    margin: 0.6rem 0;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    align-items: center;
+}
+
+.size-selector span {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.size-selector label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-weight: 600;
+}
+
+.size-selector input[type="radio"] {
+    accent-color: var(--primary-blue);
+    cursor: pointer;
+}
+
+/* ================= SUCCESS STATE FOR CART BUTTON ================= */
+.btn.added {
+    background-color: #2d6a4f !important;
+    cursor: default;
+    transform: scale(0.98);
+}

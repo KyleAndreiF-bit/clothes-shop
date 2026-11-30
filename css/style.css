@@ -323,3 +323,24 @@ footer {
     cursor: default;
     transform: scale(0.98);
 }
+
+.item-image {
+    flex: 1;
+    max-width: 220px;
+    background-color: #e5e7eb;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    overflow: hidden; /* Keeps anything from spilling outside the box */
+}
+
+.item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Keeps the full hoodie visible without cropping */
+    background-color: #ffffff;
+}
